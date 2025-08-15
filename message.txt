@@ -1,0 +1,116 @@
+import promptSync from 'prompt-sync';
+const prompt = promptSync();
+
+// number, string, boolean - Primitive values
+// Приклад 1
+/*function checkNumber(userNumber:number, diveder:number):void 
+{
+    if(userNumber % diveder == 0)
+        console.log('Так ваше число ділиться на ' + diveder)
+    else   
+        console.log('Ваше число не ділиться на '+ diveder)
+}
+
+let number = Number(prompt('Введіть число щоб його перевірити: '));
+
+checkNumber(number, 3);
+checkNumber(number, 5);
+checkNumber(number, 7);
+checkNumber(number, 9);
+checkNumber(number, 6);
+checkNumber(number, 12);
+
+//Приклад 2
+
+function checkValidString(userString:string, systemValue:string):boolean 
+{
+   if(userString == systemValue)
+       return true;
+   else
+       return false;
+}
+
+
+let login = prompt('Input login: ');
+let password =  prompt('Input passworf: ');
+
+
+if (checkValidString(login, "admin") && checkValidString(password, "12345"))
+    console.log('Login successful');
+else
+    console.log('Access denied');
+
+// Приклад 3
+
+function sum(number1:number, number2:number):number 
+{
+    return number1 + number2;
+}
+
+let result:number = sum(10, 20);
+console.log('Sum is: ' + result);
+
+result = sum(657, 789);
+console.log('Sum is: ' + result);
+
+console.log('Sum is: ' + sum(456, 678));
+console.log('Sum is: ' + sum(234, 567));
+
+// Приклад 4
+
+function checkLenghtString(userString:string, minLength:number):boolean 
+{
+    if(userString.length >= minLength)
+        return true;
+    else
+        return false;
+}
+
+type User = {
+    email: string;
+    password: string;
+};
+
+console.log('Register new user');
+let emailUser = prompt('Input your email: ');
+let passwordUser =  prompt('Input your passworf: ');
+
+if (checkLenghtString(emailUser, 6) && checkLenghtString(passwordUser, 8)) {
+
+    let person: User = {
+        email: emailUser,
+        password: passwordUser
+    };
+
+    console.log('User registered successfully with email: ' + person.email);
+}
+else {
+    console.log('Invalid email or password length');
+}*/
+
+// Приклад 5
+type Book = {
+    id: number;
+    title: string;
+    author: string;
+    genre: string;
+    description: string;
+    isbn: string;
+    image: string;
+    published: string;
+    publisher: string;
+};
+
+let myBook: Book = {
+    id: 1,
+    title: "Rabbit was still.",
+    author: "Hershel Gusikowski",
+    genre: "Fuga",
+    description: "Queen. 'Their heads are gone, if it wasn't trouble enough hatching the eggs,' said the Hatter, 'I cut some more of the moment she appeared; but she did not wish to offend the Dormouse fell asleep.",
+    isbn: "9790850795034",
+    image: "http://placeimg.com/480/640/any",
+    published: "1992-12-09",
+    publisher: "Ipsam Voluptatibus"
+};
+
+console.log('Book details: ' + myBook.title + ' by ' + myBook.author);
